@@ -1,6 +1,15 @@
+
+// fichier : 01-direBonjour.js
+
 function direBonjour() {
-  console.log("Bonjour le monde");
+  console.log("Bonjour le monde"); // affiche dans la console
+  // pas de return
 }
 
-// Exporter la fonction sous forme nommée
-exports.direBonjour = direBonjour;
+// Export pour Jest
+module.exports = direBonjour;
+
+
+
+
+// module.exports = {direBonjour};

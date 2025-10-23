@@ -9,10 +9,20 @@
 
   Placeholder : levée d'erreur pour indiquer que l'exercice doit être implémenté.
 */
+
+
+
+//-------------------------------------------------------
 function saluer(nom) {
-  // Exercice non implémenté : afficher Bonjour, [nom] ou Bonjour, inconnu
-  // Placeholder neutre : ne fait rien et retourne undefined.
+  if (typeof nom === "string" && nom.trim() !== "") {
+    console.log("Bonjour, " + nom);
+  } else {
+
+    console.log("Bonjour, inconnu");
+  }
 }
 
-// Ne pas modifier la ligne ci-dessous
+saluer();
+
+
 module.exports = { saluer }
